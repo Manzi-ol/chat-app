@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chat | Project #36</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <p class="eyebrow">Project #36</p>
+      <h1>Rooms</h1>
+      <p id="status" class="status">Connecting...</p>
+    </header>
+
+    <section id="join" class="panel">
+      <div class="grid">
+        <label class="field"><span>Name</span><input id="name" value="Manzi" maxlength="24" /></label>
+        <label class="field"><span>Room</span><input id="room" value="general" maxlength="24" /></label>
+      </div>
+      <button id="joinBtn" class="primary">Join room</button>
+    </section>
+
+    <section id="chat" class="panel hidden">
+      <div class="roombar">
+        <strong id="roomName">#general</strong>
+        <span id="memberCount" class="muted"></span>
+      </div>
+      <ul id="messages" class="messages"></ul>
+      <form id="send" class="send">
+        <input id="text" placeholder="Write a message..." autocomplete="off" maxlength="500" />
+        <button class="primary" type="submit">Send</button>
+      </form>
+    </section>
+
+    <p class="credit">Manzi's 100 Projects Roadmap</p>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>
