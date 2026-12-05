@@ -23,7 +23,12 @@ export function sanitizeMessage(text, max = 500) {
 }
 
 export function sanitizeRoom(room) {
-  return sanitizeMessage(room, 24).toLowerCase().replace(/[^a-z0-9-_]/g, "");
+  return sanitizeMessage(room, 24)
+    .toLowerCase()
+    .replace(/[\s_]+/g, "-")
+    .replace(/[^a-z0-9-]/g, "")
+    .replace(/-+/g, "-")
+    .replace(/^-|-$/g, "");
 }
 
 export function createServer() {
