@@ -34,7 +34,7 @@ test("sanitizeMessage rejects non-strings", () => {
 });
 
 test("sanitizeRoom keeps safe characters", () => {
-  assert.equal(sanitizeRoom("My Room!! 123"), "myroom-123");
+  assert.equal(sanitizeRoom("My Room!! 123"), "my-room-123");
 });
 
 test("two clients can chat in a room", async () => {
