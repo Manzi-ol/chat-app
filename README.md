@@ -63,3 +63,16 @@ clients, and asserts that a message from one arrives at the other.
 ---
 
 Built by [Manzi](https://github.com/Manzi-ol) - Phase 2: Real Projects.
+
+## Deploy
+
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/Manzi-ol/chat-app)
+
+The repo ships a `render.yaml` blueprint, a `Procfile`, and a `Dockerfile`, so it can run on any container host:
+
+```bash
+docker build -t chat-app .
+docker run -p 3000:3000 -e PORT=3000 chat-app
+```
+
+Static hosting: https://manzi-ol.github.io/
