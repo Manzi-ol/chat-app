@@ -74,5 +74,3 @@ The repo ships a `render.yaml` blueprint, a `Procfile`, and a `Dockerfile`, so i
 docker build -t chat-app .
 docker run -p 3000:3000 -e PORT=3000 chat-app
 ```
-
-Static hosting: https://manzi-ol.github.io/
